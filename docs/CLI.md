@@ -2,20 +2,20 @@
 
 Use the standalone client to create a note, check a pool, or submit a withdrawal without the interface. It includes the prover and accepts Classic v2 notes for Solana Mainnet. Use Node.js 24 or later and npm.
 
-## Install version 0.10.0
+## Install version 0.11.0
 
-Download [hurricash-cli-0.10.0.tgz](https://hurri.cash/downloads/hurricash-cli-0.10.0.tgz) and [its checksum](https://hurri.cash/downloads/hurricash-cli-0.10.0.tgz.sha256). Check the digest against the [release recorded in the docs repository](https://github.com/hurricash/hurricash-docs/blob/main/docs/CLI.md) before installing.
+Download [hurricash-cli-0.11.0.tgz](https://hurri.cash/downloads/hurricash-cli-0.11.0.tgz) and [its checksum](https://hurri.cash/downloads/hurricash-cli-0.11.0.tgz.sha256). Check the digest against the [release recorded in the docs repository](https://github.com/hurricash/hurricash-docs/blob/main/docs/CLI.md) before installing.
 
 ```text
-f50d4a25a1f36ae3af5369984e00cbb1da1905ad79452c433222f38cff3466a1
+5b11343be40dedc2a2fb2b9ac3bf79c53f519b75b094fdda13cb3dac352e7800
 ```
 
 Run these commands from the download directory.
 
 ```sh
-shasum -a 256 hurricash-cli-0.10.0.tgz
-shasum -a 256 -c hurricash-cli-0.10.0.tgz.sha256
-npm install -g --ignore-scripts ./hurricash-cli-0.10.0.tgz
+shasum -a 256 hurricash-cli-0.11.0.tgz
+shasum -a 256 -c hurricash-cli-0.11.0.tgz.sha256
+npm install -g --ignore-scripts ./hurricash-cli-0.11.0.tgz
 hurricash --version
 hurricash classic --help
 ```

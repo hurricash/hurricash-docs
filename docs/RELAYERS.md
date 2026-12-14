@@ -4,7 +4,13 @@ A relayer signs and submits a user's public proof and payout terms. The worker p
 
 ## Check who can register
 
-Open [Relayers](https://hurri.cash/relayers) and read the live registry. During bootstrap, only the designated launch operator can register. Once the registry activates staking for the official mint, public operators must stake at least **2,000 HURRI**. A token listing alone does not change the registry.
+Open [Relayers](https://hurri.cash/relayers) and read the live registry. During bootstrap, only the designated launch operator can register. The planned minimum per operator is **0.5% of the total HURRI supply at staking activation**. Public registration requires the program upgrade and mint activation. Listing on a launchpad cannot open registration.
+
+## Calculate the minimum
+
+The registry reads the mint's total supply at activation and stores it in base units. Divide that number by 200 and round up to a whole base unit. The result stays fixed for every operator, including the launch operator, even if someone later burns tokens.
+
+For example, a supply of 1,000,000,000 HURRI would require 5,000,000 HURRI per operator. The mint's actual supply determines the amount. The token price, circulating supply and liquidity in a trading pool do not enter the calculation.
 
 Use a separate operator wallet for registration and stake management. The worker needs a dedicated, funded signer. Keep the operator key off the worker host.
 

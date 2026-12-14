@@ -20,6 +20,10 @@ The last command reads both program deployments, the six pools and the registry 
 
 Use `classicContext` for the pool, `parseClassicPin` for the manifest and `assertClassicRelease` to compare the programs with the pinned release. Read the commitment pages in order. Use `proveWithdrawal` locally. [Classic v2](PROTOCOL.md) describes the proof inputs.
 
+## Relayer stake
+
+The directory returns exact strings for token amounts. During bootstrap, `activationSupplyBaseUnits` is null and `requiredStakeBaseUnits` is zero. After activation, the proposed registry format keeps the existing 113-byte prefix and appends the mint's activation supply as a little-endian u64. The SDK computes `requiredStakeBaseUnits` as the ceiling of that value divided by 200. Compare it to `stakedUnits` using integers. Use `requiredStake` for display in HURRI.
+
 ## Classic worker
 
 Append paths to the registered endpoint, preserving its path prefix. Only contact a selected operator or a trusted first-party endpoint. Do not follow redirects.
