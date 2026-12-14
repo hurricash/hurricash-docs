@@ -1,33 +1,22 @@
 # Hurricash documentation
 
-Start with [SOL pools](docs/START.md) for deposits, withdrawals and the standalone CLI. A withdrawal note gives its holder access to the deposit. Keep it private and out of support requests, screenshots and GitHub issues.
+[Open Hurricash](https://hurri.cash) · [Read the guides](https://hurri.cash/docs) · [View the Mainnet pools](https://hurri.cash/pool)
 
-## Using the protocol
+These guides cover Classic v2 on Solana Mainnet. A withdrawal note gives its holder access to the funded amount. Keep the file private.
 
-- [Create and save a note](docs/NOTES.md)
-- [Choose a relayer or submit a withdrawal yourself](docs/WITHDRAWALS.md)
-- [Run a relayer](docs/RELAYERS.md)
-- [Choose Solana RPC endpoints](docs/RPC.md)
-- [SDK and API reference](docs/API.md)
-
-## Source repositories
-
-| Repository | Contents |
+| Task | Guide |
 | --- | --- |
-| [hurricash-interface](https://github.com/hurricash/hurricash-interface) | React application and browser tests |
-| [hurricash-sdk](https://github.com/hurricash/hurricash-sdk) | TypeScript clients, Classic proof artifacts and network pins |
-| [hurricash-relayer](https://github.com/hurricash/hurricash-relayer) | Rust worker and RPC proxy |
+| Fund a note | [Getting started](docs/START.md) |
+| Back up a note or move it between clients | [Withdrawal notes](docs/NOTES.md) |
+| Choose a fee payer and check a payout | [Withdraw SOL](docs/WITHDRAWALS.md) |
+| Review registration and run a worker | [Run a relayer](docs/RELAYERS.md) |
+| Use the standalone client | [Command line](docs/CLI.md) |
+| Inspect the program and proof | [Protocol](docs/PROTOCOL.md) |
+| Integrate with a worker | [SDK and API](docs/API.md) |
+| Change RPC providers | [RPC endpoints](docs/RPC.md) |
 
-## Engineering archive
+## Check a change
 
-The original workspace covered several versions of the protocol. Classic v2 uses a single withdrawal transaction. The staged verification reports describe the earlier v1 work. Each [measurement](verification/results) belongs to the network and build identified in the report.
+Run `node scripts/check.mjs` to validate the guide set, local links and section anchors. The [interface](https://github.com/hurricash/hurricash-interface) pins a revision of this repository in its `content` submodule. Update that reference and run the browser suite whenever an article or route changes.
 
-- [Protocol and wire format](docs/PROTOCOL.md)
-- [Staged verification](docs/STAGED.md)
-- [Tests and benchmarks](docs/BENCHMARK.md)
-- [Development environment](docs/LOCAL.md)
-- [Implementation plan](docs/BUILD.md)
-- [Stack status](docs/STATUS.md)
-- [Delivery checklist](docs/TODO.md)
-
-The interface imports these Markdown files from a pinned commit. Run `node scripts/check.mjs` with Node.js 24 or later to check local links, section references and JSON files.
+[TypeScript SDK](https://github.com/hurricash/hurricash-sdk) · [Rust relayer](https://github.com/hurricash/hurricash-relayer)
