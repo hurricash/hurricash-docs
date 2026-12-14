@@ -1,0 +1,36 @@
+{
+  "checkedAtUTC": "2026-12-11T05:03:12.772Z",
+  "rpc": "https://api.devnet.solana.com",
+  "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "commitment": "finalized",
+  "observedSlot": 531791749,
+  "phase": "payout-and-cleanup-finalized",
+  "pool": "0.01",
+  "poolAddress": "6cA62CcPGfPHCt8zddqnkfmkXPKdYqKEGUm2YHgVQqcA",
+  "uploadAccount": "CDaxWsBxgXCfLxMKNUNSRSFAoUSQtJZKbXKQXFfjPEj6",
+  "bufferAccount": "Ga4NG8gfkuDMnJA7xNEsVusTPSCkYdt5ZCsK8MMasjms",
+  "spentAccount": "aiJ4Zut2dkgTqvqL4R25C2g5R3yDih2EWzM6jMr2P2h",
+  "progress": null,
+  "verification": null,
+  "payout": {
+    "receiptAccount": "aiJ4Zut2dkgTqvqL4R25C2g5R3yDih2EWzM6jMr2P2h",
+    "recipient": "2taNi3PrjVkfymRhBk6WgnqAQBqBknjyWTLgfobeVo4v",
+    "amountLamports": "10000000",
+    "settlementSlot": "531791392"
+  },
+  "finalEvidence": {
+    "signature": "ZpyS5KuyVEH4MLAL4m25g2zwkuKChYgnEBdbesiGoXzLwaHagHGhApF2ogoTehkxvvx2kqPeiwohJykuaVqcw6U",
+    "payoutNetworkFeeLamports": 5000,
+    "permanentSpentRentLamports": "929575",
+    "recipientNetCreditLamports": "9065425",
+    "relayerFeeLamports": "0",
+    "runFeeAllowanceUsedLamports": "8130000",
+    "closedAccounts": [
+      "CDaxWsBxgXCfLxMKNUNSRSFAoUSQtJZKbXKQXFfjPEj6",
+      "Ga4NG8gfkuDMnJA7xNEsVusTPSCkYdt5ZCsK8MMasjms",
+      "HphQjqr11YmdUixBvTi2SBGapwG6TywLTD4btPJZF1zu"
+    ],
+    "cleanupObservedSlot": 531791751,
+    "runnerConfirmedAllTemporaryAccountsClosed": true
+  }
+}

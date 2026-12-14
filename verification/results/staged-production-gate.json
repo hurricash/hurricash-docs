@@ -1,0 +1,47 @@
+{
+  "sponsorship": {
+    "enabled": false,
+    "owner": "GhXcKzadg8EvYoKobqWCCePU7CFJBvQTwVD2VBrghWvX",
+    "sponsor": null,
+    "ownerOfflineTransactions": 0,
+    "sponsorDonatedRentLamports": 0
+  },
+  "runtime": "LiteSVM",
+  "finality": null,
+  "signed": true,
+  "uploadTransactionVersion": 0,
+  "packedVerificationInstructions": 0,
+  "fixtureAccountsSeeded": false,
+  "proofSha256": "",
+  "protocolGenesis": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+  "verifierSha256": "e54ad60cd8eaad1c1890f46cf577b968e36d8dba297f62d8aba004f77b04c6a2",
+  "poolSha256": "a82d4bac5c08b2ae4cbfcb0a82ef588b967e63a6c927c050f52d12935a67d714",
+  "steps": {
+    "initialize_pool": {
+      "count": 1,
+      "maxCU": 49604,
+      "minCU": 49604,
+      "networkFeeLamports": 5000,
+      "firstSignature": "4CTsnaPnuKc9BD2ZZnZseY5tcFdKwzxFFXadwyxTXGrS2c1pypyXm9WzAmiy63SFi5jHxu8m8NEDwn2rVoWdgFzs",
+      "lastSignature": "4CTsnaPnuKc9BD2ZZnZseY5tcFdKwzxFFXadwyxTXGrS2c1pypyXm9WzAmiy63SFi5jHxu8m8NEDwn2rVoWdgFzs"
+    }
+  },
+  "checks": [
+    "The public-deposit build rejected the fixture depositor with DepositsPaused and preserved pool state and vault balance."
+  ],
+  "inputRootsAuthenticated": 0,
+  "commitRootsAuthenticated": 0,
+  "settlementPaid": false,
+  "economics": {
+    "successfulTransactionFeesLamports": 5000,
+    "expectedRejectionFeesLamports": 5000,
+    "positiveWithdrawalFeesLamports": 0,
+    "temporaryRentRecoveredLamports": 0,
+    "temporaryRentByAccount": {},
+    "temporaryAccountBytes": {},
+    "permanentAccountBytes": {},
+    "spentNullifierRentLamports": 0,
+    "permanentVerificationSequenceRentLamports": 0
+  },
+  "payout": null
+}

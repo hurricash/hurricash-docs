@@ -1,0 +1,542 @@
+{
+  "mainnetDeployment": {
+    "frontend": {
+      "delivery": "HTTPS static hosting",
+      "onchainLamports": 0
+    },
+    "denominationsSOL": [
+      "0.1",
+      "1",
+      "10",
+      "25",
+      "50",
+      "100"
+    ],
+    "rpc": "https://api.mainnet-beta.solana.com",
+    "estimates": {
+      "deployed": {
+        "quotedUTC": "2026-12-10T12:01:21.174004+00:00",
+        "finalizedMainnetSlot": 479791976,
+        "verifierRentLamports": 2627697375,
+        "poolProgramRentLamports": 1147896375,
+        "poolVaultAndRegistryRentLamports": 22374175,
+        "estimatedBaseFeeLamports": 7325000,
+        "storageLamports": 3797967925,
+        "totalLamports": 3805292925
+      },
+      "size-candidate": {
+        "quotedUTC": "2026-12-10T12:02:26.453673+00:00",
+        "finalizedMainnetSlot": 479792277,
+        "verifierRentLamports": 1863725775,
+        "poolProgramRentLamports": 1018734375,
+        "poolVaultAndRegistryRentLamports": 22374175,
+        "estimatedBaseFeeLamports": 5605000,
+        "storageLamports": 2904834325,
+        "totalLamports": 2910439325
+      },
+      "release-candidate": {
+        "quotedUTC": "2026-12-10T14:47:36.132157+00:00",
+        "finalizedMainnetSlot": 479838533,
+        "verifierRentLamports": 1507778375,
+        "poolProgramRentLamports": 935160175,
+        "poolVaultAndRegistryRentLamports": 22374175,
+        "estimatedBaseFeeLamports": 4765000,
+        "storageLamports": 2465312725,
+        "totalLamports": 2470077725
+      },
+      "preDeveloperRegistry": {
+        "quotedUTC": "2026-12-10T12:31:34.500049+00:00",
+        "finalizedMainnetSlot": 479800438,
+        "verifierRentLamports": 1498384775,
+        "poolProgramRentLamports": 879045775,
+        "poolVaultAndRegistryRentLamports": 22374175,
+        "estimatedBaseFeeLamports": 4635000,
+        "storageLamports": 2399804725,
+        "totalLamports": 2404439725
+      }
+    },
+    "sizeCandidateSavingsVsPreviousOnchainFrontendLamports": 1883902575,
+    "currentBuildProfile": "release-candidate",
+    "releaseCandidateChecks": {
+      "cleanBuild": {
+        "poolAndVerifierMatchInstalledTestBytes": true,
+        "rustWorkspacePassed": true,
+        "sdkPassed": true,
+        "oversizeStackFrames": 0
+      },
+      "productionGuards": {
+        "genesis": "HErG9HRgqLtt8TkVgzU2CsKzHD2Um8ms8RzVPb9nTMH4",
+        "program": "3U99wa39kqXSvK2ni5MtAUUqjuWdU9brKZoRwmP7CcNL",
+        "releaseDepositsClosed": true,
+        "removedInstructionRejected": true,
+        "vaultUnchanged": true,
+        "rejectedDeposit": "3ekzoJGjNuZYXscGaGVZNCYaD9dZGq5WQtkWTWBpUGXW3gDaqax353zwPQJ333iF5eJSvHJJK3tYJQn4Ut4LXvjQ",
+        "rejectedRemovedInstruction": "5EM7kFGEA948xhT7z1N6rzyjW3Y7AKiFpycAs6qRszH6roeqDg3rYY2FrdpiMhAVgPhJtnSRDUKG16FowVaLepHp"
+      },
+      "registryAdmission": {
+        "genesis": "EHCUr1t1MjX26ti3YvADyL233zhtYoKgFUaPsoKxjYSe",
+        "poolProgram": "3U99wa39kqXSvK2ni5MtAUUqjuWdU9brKZoRwmP7CcNL",
+        "registry": "5xGrTCnJiMQ3L1TnVFzJupQP4abGLLaiScsUALtgfZ4u",
+        "developerOperator": "HbVqhLy9FJm4teGDf7GJpFus7NoGt9frrXoDTDHKtzcy",
+        "governance": "CavbTzfeoGikyJ4RhYGFcyH6QK4cmtaK5NLgAJABf2oT",
+        "bootstrapQuoteLamports": "87500000",
+        "publicStakingQuoteLamports": "62500000",
+        "mintAbsentDuringBootstrap": true,
+        "developerExemptionAfterActivation": false,
+        "gatewayMatchedDirectRpc": true,
+        "signatures": {
+          "initializeDeveloperPhase": "c8MHpE7AhMLCHjyJBu2aX48HcmhDogBmJjj5jnjiHE5iU5Tj1P9p4PRYAreByCUv9LcW8dUvqDG4Fc5r7ZntfuS",
+          "registerDeveloper": "4fDf53Q2Z2mioHyhGjadCHQRgUvMqUXSRE4C9K1sQLGsRvMcwC3PnwHFxuh181aEHWxDDbLjvCv2fGyVHDsMgA1p",
+          "developerHeartbeat": "kZ6K8JPLE44NJTm38qYxs8X8sfqCtGdybFmXyu8BTiw8VL5yuJGtoVidhSHYPkjcSyjir6K67Qk2H2KXYC78NTQ",
+          "activateOfficialMintFixture": "3KREzwkSahBvM3FjwoX8Z7roG8aseGdYMSu5aMnxV8ELPtjdPbXsnHuMQeceXBg3BuPvK3vrynwuoVFeDtPRSoH1",
+          "stakePublicOperator": "3i4A7UH22ztLwVYeKJFSDYYvZusavom9cDi39qdRt5CHn18LKSBaqmmokXqttF2jN9fEyuY7qojsQF5tCzfh6o8y",
+          "publicOperatorHeartbeat": "26gjkbwYZ4daRApCLHycHsBUthSE1uvXVdvhzY1r8z5g2sApmA4pM1xJChtotCcTwAxdAi8W8vn23X1WyMYoTPac"
+        }
+      }
+    },
+    "preDeveloperRegistryChecks": {
+      "cleanBuild": {
+        "poolAndVerifierMatchInstalledTestBytes": true,
+        "rustWorkspacePassed": true,
+        "sdkPassed": true
+      },
+      "productionGuards": {
+        "genesis": "BohbMmt2E3RZuF9b5WxYQVwgHbT6ddTD4ih7q4RuW6g2",
+        "program": "3U99wa39kqXSvK2ni5MtAUUqjuWdU9brKZoRwmP7CcNL",
+        "releaseDepositsClosed": true,
+        "removedInstructionRejected": true,
+        "vaultUnchanged": true,
+        "rejectedDeposit": "4upz197ozwDiuCJSBJoHwyW5W5RNSFY7yNMJEb4t3Lygg1qmig7j1KkbtbEU1go1jH5vak2DnAY7Bg9o1DeSaZ48",
+        "rejectedRemovedInstruction": "59r9N1aMzsrC41ZgDqmoiFmbWMEExFwjvnrc65mxWVyJrxW4K46KXLqi97odcncQLSnhZVRJ9WRZnMiQg9HBnj9e"
+      },
+      "qualificationLedger": {
+        "genesis": "CTHtxVVe9iFuoTbx8ErGnuRA7YzCpeRif19GQB75hP7H",
+        "depositDenominationsSOL": [
+          "0.01",
+          "0.1",
+          "1",
+          "10",
+          "25",
+          "50",
+          "100"
+        ],
+        "concurrentDepositSignatures": [
+          "5rik1HR797oLcs6DBLixntSH8wKGmzEGKTckZtpJKqcg6mhiWfYunK7d1T3XKUcgwhXDp2Yrr5D8MNYak9y4KYUL",
+          "47ied5rZ65obhrySgZy95PXvGirupkcAyEEJXMWxEjqfydfq6VGqjxrFyb3WFqKb3YqoP6ybXxYczJ6jqmVMFSoc"
+        ],
+        "fourDepositsInOneTransaction": {
+          "notes": 4,
+          "signature": "3VjEeiKHyrX7diVoutJHMpfUMHdyytH647t9T5UkFfxQH1SRSU2dUKsS9sjFo9gQ49rjD2vHiWZ2ScQV3c9yATMh",
+          "feeLamports": 5000,
+          "computeUnits": 1144596
+        },
+        "failedWithdrawalPreservedVault": true,
+        "failedWithdrawalPreservedNullifier": true,
+        "rootAgeRejected": 65,
+        "underfundedRelayerExcluded": true,
+        "expiredHeartbeatExcluded": true,
+        "token2022StakeRegistration": "tJn5AJmXX4GhPWmHeH4j9yAX1uHgQBuqhzzfz7quLqXrv9iAR3Yn7TUyAPQULBPT2PGWhhX4XsfcaMGXjBek9mn",
+        "token2022Unstake": "3qwMp7QBdFNGnVcTzE7jMZsK59m8hCa6zUzVTkxUDDYmS84xfDEb4XypAsRNbVTq9C7pVYikcf8VNarziY4zAqd1",
+        "feeBasisPoints": [
+          25,
+          30,
+          35
+        ]
+      },
+      "legacyTokenLedger": {
+        "genesis": "4sjbSXEMfkgLL9qnuGJviQYa7gNdpH2yoBpjY6mWRrvG",
+        "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "minimumStakeTokens": 2000,
+        "stakeRegistration": "p2mpe6o8XwpjcmhAcZWqfxt8zqqMx7LpgUUvrZVrmi7BZwqgLyaUCj4Ea6aPYgU9XnwqqEZT2bEGP1tTsyBSVA2",
+        "unstake": "2wad8Zr9Ao3ZGSubSv6zkeAgcwYVyZkqyRJsuSN1VWkMqxqU47nbmFssYMmz3B2Qok6qeg8SfjEkaTvwRJDDqHfn",
+        "feeBasisPoints": [
+          25,
+          30,
+          35
+        ]
+      }
+    }
+  },
+  "checkedUTC": "2026-12-10T11:54:30.825258+00:00",
+  "networkForPrices": "Solana mainnet-beta",
+  "rpc": "https://api.mainnet-beta.solana.com",
+  "rentQuoteSlot": 479790079,
+  "feeQuoteSlot": 479790443,
+  "rentLamportsPerByte": 2575,
+  "baseFeeLamportsPerSignature": 5000,
+  "poolDenominationsSOL": [
+    "0.1",
+    "1",
+    "10",
+    "25",
+    "50",
+    "100"
+  ],
+  "poolVaultAndRegistryRentLamports": 22374175,
+  "basis": "The mainnet deployment uses HTTPS hosting and exact-length loader-v3 accounts for the two financial programs. The earlier estimates for publishing a web archive onchain are retained as measurements. Pool and registry initialization use one transaction each.",
+  "programs": {
+    "verifier": {
+      "release": {
+        "elfBytes": 1020128,
+        "elfSha256": "95bfc077ad968f8906f056d195a6f06e58097db4f64b404b5fc4f02315411d66",
+        "mainnetStorageLamports": 2627697375,
+        "baseFeeSignatures": 1013
+      },
+      "sizeCandidate": {
+        "elfBytes": 723440,
+        "elfSha256": "6801f30da52ded44d0c8402a325321d30027e95c820fa82d94746c0e39598a9c",
+        "mainnetStorageLamports": 1863725775,
+        "baseFeeSignatures": 719
+      },
+      "storageSavedLamports": 763971600,
+      "releaseCandidate": {
+        "elfBytes": 585208,
+        "elfSha256": "5cf6a9544c2b943fbc8476edae205e8cce748d83e5022c80be4759a5e574579b",
+        "baseFeeSignatures": 583,
+        "mainnetStorageLamports": 1507778375
+      }
+    },
+    "pool": {
+      "release": {
+        "elfBytes": 445448,
+        "elfSha256": "72281492523f012e9391db4d4840e60db9fb6442e7ad577ebbe3907c29c5ecd1",
+        "mainnetStorageLamports": 1147896375,
+        "baseFeeSignatures": 445
+      },
+      "sizeCandidate": {
+        "elfBytes": 395288,
+        "elfSha256": "450db4d45bbc2e950b26ef193c386268e6c8f17140a27631b3fb0d745d2f0039",
+        "mainnetStorageLamports": 1018734375,
+        "baseFeeSignatures": 395
+      },
+      "storageSavedLamports": 129162000,
+      "releaseCandidate": {
+        "elfBytes": 362832,
+        "elfSha256": "970d203f9a63dc5ecb0ae3754251aecdacc348b5bd8a9bd99966945a16f23a33",
+        "baseFeeSignatures": 363,
+        "mainnetStorageLamports": 935160175
+      }
+    },
+    "frontend": {
+      "release": {
+        "elfBytes": 896120,
+        "elfSha256": "bc15bc2866cc66d24cc5e090f6315adec643b6c6ad3dca322785dfa7458d7942",
+        "mainnetStorageLamports": 2308376775,
+        "baseFeeSignatures": 891
+      },
+      "sizeCandidate": {
+        "elfBytes": 729864,
+        "elfSha256": "fb7ab5ddb648fc8aa96800ce22247489a197117a3643b7ea0d03a36b00cb7430",
+        "mainnetStorageLamports": 1880267575,
+        "baseFeeSignatures": 727
+      },
+      "storageSavedLamports": 428109200
+    }
+  },
+  "estimates": {
+    "publicBuild": {
+      "totalLamports": 6118124700,
+      "storageLamports": 6106344700,
+      "estimatedBaseFeeLamports": 11780000
+    },
+    "compressFrontendOnly": {
+      "totalLamports": 5689195500,
+      "storageLamports": 5678235500,
+      "estimatedBaseFeeLamports": 10960000
+    },
+    "sizeBuildAndCompressedFrontend": {
+      "totalLamports": 4794341900,
+      "storageLamports": 4785101900,
+      "estimatedBaseFeeLamports": 9240000
+    }
+  },
+  "estimatedSavingLamports": 1323782800,
+  "sequentialLoaderTests": {
+    "baseline": {
+      "genesis": "23B6dNnXaZAQs3iSwokg5myDtpGG2wEt3MoqmACMRdcB",
+      "accountRentPerByte": 6960,
+      "initialPayerLamports": 16464440720,
+      "singleFunding": true,
+      "programRentLamports": 16444440720,
+      "programs": {
+        "verifier": {
+          "elfBytes": 1020128,
+          "signature": "ULK8EQQsHe92LZh81GNTjzNL4yW7jc7EvR8UX3UNTJyuxc3nUs6Ew6Rh7j7vWq5fozBEwfzPCur2QkU8Ad3KLd1",
+          "rentLamports": 7102436400,
+          "debitedLamports": 7107501400,
+          "remainingBufferLamports": 0
+        },
+        "frontend": {
+          "elfBytes": 896120,
+          "signature": "5bnNKjJ3GKrdgFTVjmWLDpvbrmxzjxa7E9v9Xf4yu4Uj3CubgWvjG8ZKhAKZqzBAaRWDGozYuzvimeBgq92QWSuX",
+          "rentLamports": 6239340720,
+          "debitedLamports": 6243790720,
+          "remainingBufferLamports": 0
+        },
+        "pool": {
+          "elfBytes": 445448,
+          "signature": "4MKrTWvfhjbFhyucRBjPU1ruasvaEFSssrd66GkcpGs1VdENn6K8En2hn65Hbayxge5zcVYtr9uSMWFWjtvaeS8p",
+          "rentLamports": 3102663600,
+          "debitedLamports": 3104888600,
+          "remainingBufferLamports": 0
+        }
+      },
+      "finalPayerLamports": 8260000
+    },
+    "candidate": {
+      "testGenesis": "4P8x9yezR5r3LXq69jx62F34x4CA5EEM3rDpGG1U32BN",
+      "initialPayerLamports": 12893236880,
+      "localRentPerByte": 6960,
+      "oneFunding": true,
+      "programs": {
+        "frontend": {
+          "elfBytes": 729864,
+          "elfSha256": "fb7ab5ddb648fc8aa96800ce22247489a197117a3643b7ea0d03a36b00cb7430",
+          "isolatedDeploySignature": "612xutcSx6z2HUs7R4ViYtWwTN6vNmkDy5XErCcDJRjWDPtoae3SygXctqumczzzxBAs4eymyPAMhgDxZ5s7v6e3",
+          "baseFeeSignatures": 727,
+          "bufferClosingBalance": 0
+        },
+        "verifier": {
+          "elfBytes": 723440,
+          "elfSha256": "6801f30da52ded44d0c8402a325321d30027e95c820fa82d94746c0e39598a9c",
+          "isolatedDeploySignature": "sz2J3gEN8zSogfRHCoFdDBdSVBcnSsNnNoPddGmmockWYfRMYJZtyY1RfHkSCKTTtka7KZKZi7Q3oTUMe5BzLzp",
+          "baseFeeSignatures": 719,
+          "bufferClosingBalance": 0
+        },
+        "pool": {
+          "elfBytes": 395288,
+          "elfSha256": "450db4d45bbc2e950b26ef193c386268e6c8f17140a27631b3fb0d745d2f0039",
+          "isolatedDeploySignature": "2tvpmt15jQBRXxFL7YdQtxxBKdte3pazsK7vW13KEjuYqkr825uAFtTJZVifGhDAcooUhPxMqE4yVRegmggprvXF",
+          "baseFeeSignatures": 395,
+          "bufferClosingBalance": 0
+        }
+      },
+      "frontendRecovery": {
+        "files": 27,
+        "archiveBytes": 729196,
+        "bundleSha3_384": "db9dc858eaa3cb1d845aefd42a19a029008c0ad8459397bc7641f67e078b1caa9d1dbf8f1faa11bc71f29f370bef30c4",
+        "immutable": true,
+        "identicalFiles": true
+      },
+      "finalPayerLamports": 10795000
+    },
+    "budgetRule": "Each fresh test payer received one funding transfer equal to the three local program rent requirements plus 20,000,000 lamports. No separate buffer allowance was supplied. The test validator uses a different rent rate from mainnet.",
+    "hostedReleaseCandidate": {
+      "testGenesis": "DwuPxBMCckLx7ZU38cRsBx1dpiD3b43xoFgRduZuE2kH",
+      "initialPayerLamports": 6445987040,
+      "localRentPerByte": 6960,
+      "oneFunding": true,
+      "programs": {
+        "verifier": {
+          "elfBytes": 581560,
+          "elfSha256": "691f8e4fde21c8818213585c22a5b7b9c678c220e81fa22774dbdf5a081a7e3b",
+          "isolatedDeploySignature": "5FP2nVJ9bCLnrEvWYPKQEGZ67m3jkqehBzP5EapKfE2UMGTev3KQVpcr8jhWaYgdkb4WvssRP9jYLy8TZtSu7cGj",
+          "baseFeeSignatures": 579,
+          "bufferClosingBalance": 0
+        },
+        "pool": {
+          "elfBytes": 341040,
+          "elfSha256": "c87247222d7bf4eb2fe962a6647536fdbf6b92ab0dbe8abd9e1978895e95f967",
+          "isolatedDeploySignature": "3AZR7krFPqa8UNJVNrrm1PFKybJvDTH8DUyzP7SdgWthNpDGfFoF57sr69fcR2zVNCvB5Ey7xJqRe3CMzhNgaZZG",
+          "baseFeeSignatures": 341,
+          "bufferClosingBalance": 0
+        }
+      },
+      "finalPayerLamports": 15400000
+    },
+    "developerRegistryCandidate": {
+      "testGenesis": "2FdghTSfMntkDa9DFtnJPmCYcaUyWcz2tTzbTbKASUBp",
+      "initialPayerLamports": 6623049440,
+      "localRentPerByte": 6960,
+      "oneFunding": true,
+      "programs": {
+        "verifier": {
+          "elfBytes": 585208,
+          "elfSha256": "5cf6a9544c2b943fbc8476edae205e8cce748d83e5022c80be4759a5e574579b",
+          "isolatedDeploySignature": "4kttYq6nCmQXPfUWabdAVkerRUnoxJvzrcCPMcqFxjJxPEvBEgusTL9iSF65ztehY6cSRAGsRF5FCGi3ZMqPZFaz",
+          "baseFeeSignatures": 583,
+          "bufferClosingBalance": 0
+        },
+        "pool": {
+          "elfBytes": 362832,
+          "elfSha256": "970d203f9a63dc5ecb0ae3754251aecdacc348b5bd8a9bd99966945a16f23a33",
+          "isolatedDeploySignature": "3jyxixzR4t468Gv3Mg7VKuGm7cicF82tnYuS7L4eJuCQpUUXYUNTJYkrHeAAK3Dp6iRqgmh7iUGgYvzB6fsQriJB",
+          "baseFeeSignatures": 363,
+          "bufferClosingBalance": 0
+        }
+      },
+      "finalPayerLamports": 15270000
+    }
+  },
+  "frontend": {
+    "previousReleaseProgram": "3Edyj3EozppRZYvXr7afHC89imkbn7k25j75RjpQuWzw",
+    "v1ReproducesPublishedDigest": true,
+    "v2Archive": {
+      "files": 27,
+      "archiveBytes": 729196,
+      "bundleSha3_384": "db9dc858eaa3cb1d845aefd42a19a029008c0ad8459397bc7641f67e078b1caa9d1dbf8f1faa11bc71f29f370bef30c4",
+      "immutable": true,
+      "identicalFiles": true
+    },
+    "alternativeLosslessArchiveBytes": {
+      "brotli": 739239,
+      "xz": 729196,
+      "zstd": 773252
+    },
+    "v2Reproducible": true,
+    "browserRoutesAfterRecovery": 3,
+    "hostedRequestsWithOwnRpc": 0
+  },
+  "compute": {
+    "poolInitializationCUOnLiteSVM": {
+      "baseline": {
+        "1": 38135,
+        "10": 42636,
+        "25": 41138,
+        "50": 45636,
+        "100": 38138,
+        "0.1": 39634
+      },
+      "candidate": {
+        "1": 43874,
+        "10": 48380,
+        "25": 46886,
+        "50": 51392,
+        "100": 43898,
+        "0.1": 45368
+      }
+    },
+    "isolatedAgaveCompactWithdrawal": {
+      "signature": "2dKAAmBVxUcer6fC8yiMHQRjM4wrb9Pgsvz5yZG1YPzi4uP5Sczxj2vFhypVrP5XVGpUgLhRwMHku2tM7274Qx7k",
+      "error": {
+        "InstructionError": [
+          2,
+          "ProgramFailedToComplete"
+        ]
+      },
+      "unitsConsumed": 1400000
+    },
+    "poolReleaseComparison": {
+      "runtime": "LiteSVM 1.6.3",
+      "poolBuild": "scripts/build-pool.py",
+      "sbfPlatformTools": "v1.58",
+      "basis": "Identical test keys, pool addresses, commitments and instructions in each build. The release enforces the deposit guard. A separately compiled qualification binary permits the test signer to make 35 deposits across a commitment page boundary.",
+      "earlierSizeCandidate": {
+        "release": {
+          "metrics": {
+            "init": {
+              "1": 42374,
+              "10": 45380,
+              "25": 42386,
+              "50": 46892,
+              "100": 48398,
+              "0.01": 45362,
+              "0.1": 42368
+            },
+            "rejectedDeposit": 31144,
+            "begin": 8831,
+            "write": 4829,
+            "seal": 4399,
+            "close": 4395
+          },
+          "accountDigest": "f8e6178169838beccb57eadcb77e43d3edc2a3600d12c7dfb661a18f3566e8be",
+          "passed": true
+        },
+        "fixture": {
+          "metrics": {
+            "init": {
+              "1": 42374,
+              "10": 45380,
+              "25": 42386,
+              "50": 46892,
+              "100": 48398,
+              "0.01": 45362,
+              "0.1": 42368
+            },
+            "firstDeposit": 289640,
+            "nextDeposit": 288693,
+            "fourDeposits": 1145280,
+            "newPageDeposit": 292619
+          },
+          "accountDigest": "9c00d4c1683d0a5cbe70cdd927dc8bfafceece353c97ef300fcb051ca3f7a965",
+          "passed": true
+        }
+      },
+      "releaseCandidate": {
+        "release": {
+          "metrics": {
+            "init": {
+              "1": 44643,
+              "10": 47649,
+              "25": 44655,
+              "50": 49161,
+              "100": 50667,
+              "0.01": 47631,
+              "0.1": 44637
+            },
+            "rejectedDeposit": 36683,
+            "begin": 9721,
+            "write": 5746,
+            "seal": 5307,
+            "close": 5208
+          },
+          "accountDigest": "f8e6178169838beccb57eadcb77e43d3edc2a3600d12c7dfb661a18f3566e8be",
+          "passed": true
+        },
+        "fixture": {
+          "metrics": {
+            "init": {
+              "1": 44643,
+              "10": 47649,
+              "25": 44655,
+              "50": 49161,
+              "100": 50667,
+              "0.01": 47631,
+              "0.1": 44637
+            },
+            "firstDeposit": 284608,
+            "nextDeposit": 283267,
+            "fourDeposits": 1123574,
+            "newPageDeposit": 287586
+          },
+          "accountDigest": "9c00d4c1683d0a5cbe70cdd927dc8bfafceece353c97ef300fcb051ca3f7a965",
+          "passed": true
+        }
+      },
+      "singleDepositBudget": 400000,
+      "fourDepositBudget": 1400000
+    },
+    "releaseCandidateWithdrawalVerifier": {
+      "runtime": "Agave 4.4.2",
+      "instruction": "verify",
+      "proofBytes": 2382618,
+      "unitsConsumed": 1400000,
+      "signature": "2Cpeb9UD5ZoWkuDVEmTUDMUN74ALWcT8GAUffcPi7Uhj65XxUhwkqKvgJSHj1sXUqXMiqE8GLxsQYHCpAWd1Uw9b",
+      "genesis": "GiL2XhowKuYNmMcR5VuJ2ZZwiuT9x3e2K7b9dVPEHkz7",
+      "status": "compute limit exceeded",
+      "finalizedPayout": false
+    },
+    "preDeveloperRegistryWithdrawalVerifier": {
+      "runtime": "LiteSVM 1.6.3",
+      "instruction": "verify_upload",
+      "proofBytes": 2382618,
+      "unitsConsumed": 1318793,
+      "status": "out of memory",
+      "finalizedPayout": false
+    }
+  },
+  "conditionalRentScenario": {
+    "rateLamportsPerByte": 696,
+    "candidateTotalLamportsAtSameBaseFees": 1302611232,
+    "activationVerified": false,
+    "source": "https://solana.com/upgrades/reduced-rent"
+  },
+  "qualification": "The current release candidate was installed on an isolated Agave validator. Private settlement on mainnet still depends on a verifier that completes a full payout. Earlier deployment estimates and program measurements are preserved for comparison.",
+  "excludes": [
+    "Priority fees",
+    "HURRI launch and stake",
+    "Operating SOL and infrastructure",
+    "Production governance accounts",
+    "Changes to the settlement verifier"
+  ]
+}

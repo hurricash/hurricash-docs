@@ -1,0 +1,318 @@
+{
+  "sponsorship": {
+    "enabled": false,
+    "owner": "GhXcKzadg8EvYoKobqWCCePU7CFJBvQTwVD2VBrghWvX",
+    "sponsor": null,
+    "ownerOfflineTransactions": 0,
+    "sponsorDonatedRentLamports": 0
+  },
+  "runtime": "LiteSVM",
+  "finality": null,
+  "signed": true,
+  "fixtureAccountsSeeded": false,
+  "proofSha256": "6cd5af9772586e535a3c97c4bc3c21cd94cbe7fdb8cd7b0938c9c011336c8160",
+  "protocolGenesis": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi",
+  "verifierSha256": "e54ad60cd8eaad1c1890f46cf577b968e36d8dba297f62d8aba004f77b04c6a2",
+  "poolSha256": "07d7022e78f2ead81f558cd3243caa198772e286c13e2178b8358e8f163e2f6a",
+  "steps": {
+    "initialize_pool": {
+      "count": 1,
+      "maxCU": 49604,
+      "minCU": 49604,
+      "networkFeeLamports": 5000,
+      "firstSignature": "4CTsnaPnuKc9BD2ZZnZseY5tcFdKwzxFFXadwyxTXGrS2c1pypyXm9WzAmiy63SFi5jHxu8m8NEDwn2rVoWdgFzs",
+      "lastSignature": "4CTsnaPnuKc9BD2ZZnZseY5tcFdKwzxFFXadwyxTXGrS2c1pypyXm9WzAmiy63SFi5jHxu8m8NEDwn2rVoWdgFzs"
+    },
+    "deposit": {
+      "count": 1,
+      "maxCU": 287931,
+      "minCU": 287931,
+      "networkFeeLamports": 5000,
+      "firstSignature": "2SkKbAk7DpGQFjvdByvVFqmNgZBmKtd9pD6QcrAU7YZDcZnvVRwEYzqzwcKoYFRpgVrpvx4JMdX7dBQziVVNCoaA",
+      "lastSignature": "2SkKbAk7DpGQFjvdByvVFqmNgZBmKtd9pD6QcrAU7YZDcZnvVRwEYzqzwcKoYFRpgVrpvx4JMdX7dBQziVVNCoaA"
+    },
+    "create_and_begin_upload": {
+      "count": 1,
+      "maxCU": 9852,
+      "minCU": 9852,
+      "networkFeeLamports": 10000,
+      "firstSignature": "2ejbe5SA2rgHuVcYDiqjcHZzNoJ6RAo9YW4XujAE9HFrKwQ5KVXRLaWuvvNy3A6hmZK9JxfUNzbocWkB5Z1oFV9x",
+      "lastSignature": "2ejbe5SA2rgHuVcYDiqjcHZzNoJ6RAo9YW4XujAE9HFrKwQ5KVXRLaWuvvNy3A6hmZK9JxfUNzbocWkB5Z1oFV9x"
+    },
+    "write_chunk": {
+      "count": 2656,
+      "maxCU": 5873,
+      "minCU": 5873,
+      "networkFeeLamports": 13280000,
+      "firstSignature": "2h4Vvvr3V8prVkyS6HkBnX6oCenUJmDkdEvZ5Ti9Lhk7NmCAcEW1de33225YJUxzmuZX6qhMYiS3XjC2d9NyKHQZ",
+      "lastSignature": "2jcKDStZR43tjn8SUdStuzNp7TBphG8Gysc115iSBZEUnr6aYPfCDRRcFEy6qJVfnzwHVz5WUf1n2DfvmMTtBFcY"
+    },
+    "seal_upload": {
+      "count": 1,
+      "maxCU": 5794,
+      "minCU": 5794,
+      "networkFeeLamports": 5000,
+      "firstSignature": "2tbPSjfaUXBbRhjAZUhPkedrEeJm7J24ceLwiJZCczQ6YYdnju7fYNQRtSMY7XzvVUW8Kpfi8xMrbEaGfCVmQJ19",
+      "lastSignature": "2tbPSjfaUXBbRhjAZUhPkedrEeJm7J24ceLwiJZCczQ6YYdnju7fYNQRtSMY7XzvVUW8Kpfi8xMrbEaGfCVmQJ19"
+    },
+    "begin_verification": {
+      "count": 1,
+      "maxCU": 36577,
+      "minCU": 36577,
+      "networkFeeLamports": 5000,
+      "firstSignature": "5vXdcmNTjv7pt9bfs2e8poU8qcmtxrfrCfTVctJAtSjNNaVZn3uBYeYkPUiT9jRhkm7vQwKPfQJmk5LXZNWmdX5f",
+      "lastSignature": "5vXdcmNTjv7pt9bfs2e8poU8qcmtxrfrCfTVctJAtSjNNaVZn3uBYeYkPUiT9jRhkm7vQwKPfQJmk5LXZNWmdX5f"
+    },
+    "begin_bound_ood": {
+      "count": 1,
+      "maxCU": 421332,
+      "minCU": 421332,
+      "networkFeeLamports": 5000,
+      "firstSignature": "3uKBkReETwuhvb6Z1tmVorzY94y84eWUjG2fATpcr3E8S3UAtGiD15QenDxBtXBGYEzmCApTZk69H33DdVWhsGC",
+      "lastSignature": "3uKBkReETwuhvb6Z1tmVorzY94y84eWUjG2fATpcr3E8S3UAtGiD15QenDxBtXBGYEzmCApTZk69H33DdVWhsGC"
+    },
+    "advance_quotient": {
+      "count": 8,
+      "maxCU": 184318,
+      "minCU": 184254,
+      "networkFeeLamports": 40000,
+      "firstSignature": "5PszgF6pjk3kN6ADB1AdZiUQK9MkZGCjwYmbcEVkLrtWXJobMzQVhoW4b5ZYHgHVKnRdH4XANBmVq6YA6udtZoV9",
+      "lastSignature": "4792h1PXkRiidCyt1nJtrwodAbRJrUFFgPs98cxQiZgbguBWkphBGJcafUy5jvSLep2Z4EbPK5BpFQJdJMuz1XUW"
+    },
+    "begin_bound_pcs": {
+      "count": 1,
+      "maxCU": 1059208,
+      "minCU": 1059208,
+      "networkFeeLamports": 5000,
+      "firstSignature": "21W4FdhGKF2QPpu5ZBR8e2ycpxyu1ihuuQ6K3Yf2dT6aSy8RrJAv1XTqYNPCdz7hHpRj2UEL4AdmgCfZmZ6JEJsM",
+      "lastSignature": "21W4FdhGKF2QPpu5ZBR8e2ycpxyu1ihuuQ6K3Yf2dT6aSy8RrJAv1XTqYNPCdz7hHpRj2UEL4AdmgCfZmZ6JEJsM"
+    },
+    "absorb_bound_claims": {
+      "count": 84,
+      "maxCU": 1105682,
+      "minCU": 940551,
+      "networkFeeLamports": 420000,
+      "firstSignature": "dJALoY3FqxnArNAK23b7tst3xEeJJh5zhoYGq5ctavoumVR8xwi4Livmnifa7g1h1rMmsB3yaMoQUanGpeLpwjA",
+      "lastSignature": "6JudA6PbjDSmVxAxeBwgeDN1qkcDr1uvTepvTAdcawzXbbX7qJ7LuniAZVXqNxePeW2idEj4xCVELtvFDJPEEdC"
+    },
+    "sample_queries": {
+      "count": 1,
+      "maxCU": 681157,
+      "minCU": 681157,
+      "networkFeeLamports": 5000,
+      "firstSignature": "3JbQiKL9HSUy7qYFmwjbiebnawfwsdZLy1E2ioRH1R5eU9WCVTeysiBnaBnB7auY2zzdZkjpBheXupyfe14TzZtJ",
+      "lastSignature": "3JbQiKL9HSUy7qYFmwjbiebnawfwsdZLy1E2ioRH1R5eU9WCVTeysiBnaBnB7auY2zzdZkjpBheXupyfe14TzZtJ"
+    },
+    "begin_mmcs": {
+      "count": 1,
+      "maxCU": 57688,
+      "minCU": 57688,
+      "networkFeeLamports": 5000,
+      "firstSignature": "5uiFq1wAhBs7aMXFX1GffsLcYm3ArPQ8j6FLsCt8XqQnPEc4Q2NDDWBuv5dR3McfeAiRpNqtXWU4KrD88Uj5cBLY",
+      "lastSignature": "5uiFq1wAhBs7aMXFX1GffsLcYm3ArPQ8j6FLsCt8XqQnPEc4Q2NDDWBuv5dR3McfeAiRpNqtXWU4KrD88Uj5cBLY"
+    },
+    "scan_mmcs": {
+      "count": 84,
+      "maxCU": 71723,
+      "minCU": 30841,
+      "networkFeeLamports": 420000,
+      "firstSignature": "qVtwPjYArtiXusZhWUV84DUrHeVEFvP6iejwZpQtT7XXcVyGH68gsas8nfHPwbH3MWvEMsUbEXiRPLeScKMPBGH",
+      "lastSignature": "2gWVP3fJThAFRaNaAKzJvif5NB53H4QdHgx4Xec8EgZvCimRCH1BaqbD16gYPRudySYo9Zwdhcc2DMHEJZka2PiJ"
+    },
+    "advance_input_mmcs": {
+      "count": 1124,
+      "maxCU": 972647,
+      "minCU": 334063,
+      "networkFeeLamports": 5620000,
+      "firstSignature": "jsJAQaT2k2TqpaVTzbTeu1bwd7mY23kARVCW8tFd78MoFe3z7Q4LqZ1hY61PMQ7jnXS1prKC3pDcti1nD4N84bX",
+      "lastSignature": "5RxHTDNCVJEUcni3trXtGGwg47zx5c749jnHm5g6NEJSAj1sNrmYRK8MvK8www1cDUdJNvBkGKhex9PBSuoVCEGJ"
+    },
+    "begin_air": {
+      "count": 1,
+      "maxCU": 370251,
+      "minCU": 370251,
+      "networkFeeLamports": 10000,
+      "firstSignature": "3tPq9yGRRN4m4ficsKw95tfi4ayh5mwJvTRCAbXLwYJUyLQVaSYLc12kqGrWoAK7Dc7EQCjU1Q5VtkFdhFTqdzH6",
+      "lastSignature": "3tPq9yGRRN4m4ficsKw95tfi4ayh5mwJvTRCAbXLwYJUyLQVaSYLc12kqGrWoAK7Dc7EQCjU1Q5VtkFdhFTqdzH6"
+    },
+    "advance_air": {
+      "count": 104,
+      "maxCU": 963915,
+      "minCU": 365789,
+      "networkFeeLamports": 520000,
+      "firstSignature": "3Ce7UdQtkmCuwKKeBbWHH3qqVHsn6mgwDFKw94sGoNGCnGXAwDCeSzgUgECgHZtQQnK6huqiTXQJ2WXXYEM8LHmh",
+      "lastSignature": "xuZgy3nmqPQukw4PFuaWBmGV5XGH47ujg63N1UZ11tPjWGL8tq11CvxfPHqTBj2x1MH3eKtzyrJzMJkEuV3ZHRx"
+    },
+    "begin_reduction": {
+      "count": 1,
+      "maxCU": 106310,
+      "minCU": 106310,
+      "networkFeeLamports": 5000,
+      "firstSignature": "xSuFUZj2tFZtT262HfwgJoQmxRUFcKYP6Bqbkf3SHhpX3yzhAowHrTBr6DajCsyTcrW6MQxnwnQPPiFv2JQionb",
+      "lastSignature": "xSuFUZj2tFZtT262HfwgJoQmxRUFcKYP6Bqbkf3SHhpX3yzhAowHrTBr6DajCsyTcrW6MQxnwnQPPiFv2JQionb"
+    },
+    "advance_reduction": {
+      "count": 549,
+      "maxCU": 689242,
+      "minCU": 421949,
+      "networkFeeLamports": 2745000,
+      "firstSignature": "59Sprk7ckqXMmQ6zbfZrR86JBUmCV4sh23TmGafvrNvfPLW3hCorRWjtn1A6xUETtK1XtL4AnKzpRmHD2gUg4m4i",
+      "lastSignature": "4tQsGWV2tsVWNAT6DgTuaJCHTrGoWNiPxD4Rj4dCkRGDZhth7eZaHjruQR8wztuxUYwj1DcKbT1pMyGM9hVEG26V"
+    },
+    "create_and_begin_fri": {
+      "count": 1,
+      "maxCU": 25932,
+      "minCU": 25932,
+      "networkFeeLamports": 10000,
+      "firstSignature": "3whxk3wveevTq1N4izgEzebdZ92oqqJfCLi2tE1X1wKZ2mU7eVp5CMnA47QaFNRvvqEZtrmhNZfhTJsKfmkFJxNh",
+      "lastSignature": "3whxk3wveevTq1N4izgEzebdZ92oqqJfCLi2tE1X1wKZ2mU7eVp5CMnA47QaFNRvvqEZtrmhNZfhTJsKfmkFJxNh"
+    },
+    "advance_fri": {
+      "count": 88,
+      "maxCU": 615681,
+      "minCU": 612780,
+      "networkFeeLamports": 440000,
+      "firstSignature": "5ZkZSK6BoHsDmfQqZfCFKcRgcGYEXgjBndAoF7YQb88XwCJbdvYGYFB58C1VPYQwpFW3gVDezr5ysBZ6eoNTzWhu",
+      "lastSignature": "MkzoPQsC5aHzXLLffGAKf8nwzv7tpfkzTLSReq9NFmV9SHBt4xPGJAVeeDgP2w1roWMpgmvdy5wCg4j9WJ94Wci"
+    },
+    "advance_fri_mmcs": {
+      "count": 137,
+      "maxCU": 574283,
+      "minCU": 24795,
+      "networkFeeLamports": 685000,
+      "firstSignature": "2nSuKEwWxqRbujA25TSMHvZqHQaRkKAevEUF3uQdqLrAWQmHtri4A7TbyD3nYPRHsVbzSVELsKpGpJ7W1TTTnX2r",
+      "lastSignature": "58WUspMnGUktxDWMsTVx2KKtq2ZqAdms4EtpphetaehcGF9rCxjw6CRavpjx6uCWvqMBruNPEhrCdkykHJyQsMSB"
+    },
+    "accept_verification": {
+      "count": 1,
+      "maxCU": 34043,
+      "minCU": 34043,
+      "networkFeeLamports": 5000,
+      "firstSignature": "3VWLNLvmH1B8WJtHyawoWRNPFUFHpHoZiK9ZS4F5UY1wYGipR9ASxkrPxK3fT3bu3z3BRXEHpRbxZNps3KBG4nxT",
+      "lastSignature": "3VWLNLvmH1B8WJtHyawoWRNPFUFHpHoZiK9ZS4F5UY1wYGipR9ASxkrPxK3fT3bu3z3BRXEHpRbxZNps3KBG4nxT"
+    },
+    "withdraw": {
+      "count": 1,
+      "maxCU": 84452,
+      "minCU": 84452,
+      "networkFeeLamports": 5000,
+      "firstSignature": "YXXJfbMRc4tHZPZSKZqNbKmqQbe4564VR5rvjsiLcsnTdg5yg3r1jBDw1fFAXRGqeUAAkeAbJXAKaj7J4uTyhrf",
+      "lastSignature": "YXXJfbMRc4tHZPZSKZqNbKmqQbe4564VR5rvjsiLcsnTdg5yg3r1jBDw1fFAXRGqeUAAkeAbJXAKaj7J4uTyhrf"
+    },
+    "close_air": {
+      "count": 1,
+      "maxCU": 4124,
+      "minCU": 4124,
+      "networkFeeLamports": 5000,
+      "firstSignature": "KHMTrMF6jF2xqY64Z2gZtRDJNhvZeW59mbBX8NLQbJZeeRB9jJVXJQYYAuSM2TN53cthnYkKZnyGwchvm9hz9EA",
+      "lastSignature": "KHMTrMF6jF2xqY64Z2gZtRDJNhvZeW59mbBX8NLQbJZeeRB9jJVXJQYYAuSM2TN53cthnYkKZnyGwchvm9hz9EA"
+    },
+    "close_fri": {
+      "count": 1,
+      "maxCU": 1265,
+      "minCU": 1265,
+      "networkFeeLamports": 5000,
+      "firstSignature": "5uZrPEtjAgw3YbDa5yreeET8wCvEDBgLaszQqSdRuF6tt6pLTrSskWWcisHf7rjiMxhCgaugTN1893nzh8vPzEgu",
+      "lastSignature": "5uZrPEtjAgw3YbDa5yreeET8wCvEDBgLaszQqSdRuF6tt6pLTrSskWWcisHf7rjiMxhCgaugTN1893nzh8vPzEgu"
+    },
+    "close_reduction": {
+      "count": 1,
+      "maxCU": 16577,
+      "minCU": 16577,
+      "networkFeeLamports": 5000,
+      "firstSignature": "2sMdjTESfta4y39VkkLdrRmyedvxvBGRN1B35TJGfGsXWUBCmTDVY2tDKG9yGKAxySGR6AJNyEiXk3VMQEp2f2u4",
+      "lastSignature": "2sMdjTESfta4y39VkkLdrRmyedvxvBGRN1B35TJGfGsXWUBCmTDVY2tDKG9yGKAxySGR6AJNyEiXk3VMQEp2f2u4"
+    },
+    "close_mmcs": {
+      "count": 1,
+      "maxCU": 9580,
+      "minCU": 9580,
+      "networkFeeLamports": 5000,
+      "firstSignature": "5Ve6GHdoXqkMgv16FkJkzWpBDkDqFLsMt2RcbXnsAsy1FGyHdqBdt23Ldh5439pQ6e8xp1wF2ggnCxb1pZkiJcj6",
+      "lastSignature": "5Ve6GHdoXqkMgv16FkJkzWpBDkDqFLsMt2RcbXnsAsy1FGyHdqBdt23Ldh5439pQ6e8xp1wF2ggnCxb1pZkiJcj6"
+    },
+    "close_bound_claims": {
+      "count": 1,
+      "maxCU": 17047,
+      "minCU": 17047,
+      "networkFeeLamports": 5000,
+      "firstSignature": "3KBFpyP4yLEwr9ftRA1xMtCgFDJ6gFes3pXbCBWnsa4wTDSJaK8abnaAiDJVH7uzbjyexmt5dEn4puPe4RQvEDPc",
+      "lastSignature": "3KBFpyP4yLEwr9ftRA1xMtCgFDJ6gFes3pXbCBWnsa4wTDSJaK8abnaAiDJVH7uzbjyexmt5dEn4puPe4RQvEDPc"
+    },
+    "close_verification": {
+      "count": 1,
+      "maxCU": 22283,
+      "minCU": 22283,
+      "networkFeeLamports": 5000,
+      "firstSignature": "5GRvBaGyn7AvQ28W7Bqd5Z9VMWb38S9eyeioAGUbNRacRJxnJ69JnB5xS5TLzXrqq6YXL9akvEabWdTYcmj72zWd",
+      "lastSignature": "5GRvBaGyn7AvQ28W7Bqd5Z9VMWb38S9eyeioAGUbNRacRJxnJ69JnB5xS5TLzXrqq6YXL9akvEabWdTYcmj72zWd"
+    },
+    "close_upload": {
+      "count": 1,
+      "maxCU": 5733,
+      "minCU": 5733,
+      "networkFeeLamports": 5000,
+      "firstSignature": "37N5MYXhJ3gNK1mVgwkemDAUwLyXAuHCrpjfevzTPtSaqwy6e1ekYXJrQQSMQ3CiFWmspno4PpxbjG2zYqw4LMbR",
+      "lastSignature": "37N5MYXhJ3gNK1mVgwkemDAUwLyXAuHCrpjfevzTPtSaqwy6e1ekYXJrQQSMQ3CiFWmspno4PpxbjG2zYqw4LMbR"
+    }
+  },
+  "checks": [
+    "A signed 0.01 SOL deposit created the proof's exact single-leaf root.",
+    "Signed creation, contiguous writes, and sealing reproduced the exact proof payload.",
+    "The active session pinned its sealed upload and rejected a second use of its serial.",
+    "Sampled indices and extension-field challenges match the native proof.",
+    "All seven serialized opening offsets end at the final polynomial.",
+    "The three input multiproofs reached their transcript-bound roots and reject further input steps.",
+    "All 3,442 AIR constraints matched the accumulated quotient.",
+    "All 88 DEEP evaluations matched the native Plonky3 opening reductions.",
+    "The 88 four-round FRI folds reached the declared final polynomial and produced all 352 expected leaf hashes.",
+    "All three input roots and all four commit-phase roots authenticated before session acceptance.",
+    "The vault paid the committed recipient and fee amounts, and the permanent nullifier prevented a second payout.",
+    "All temporary accounts closed and the payer recovered their measured lamports, net of closing fees."
+  ],
+  "inputRootsAuthenticated": 3,
+  "commitRootsAuthenticated": 4,
+  "settlementPaid": true,
+  "economics": {
+    "successfulTransactionFeesLamports": 24290000,
+    "expectedRejectionFeesLamports": 30000,
+    "positiveWithdrawalFeesLamports": 24280000,
+    "temporaryRentRecoveredLamports": 12308494560,
+    "temporaryRentByAccount": {
+      "air": 4521200,
+      "fri": 87177880,
+      "reduction": 25811480,
+      "mmcs": 27264360,
+      "ood": 11546840,
+      "pcs": 6918960,
+      "session": 2794000,
+      "upload": 1061720,
+      "buffer": 12141398120
+    },
+    "temporaryAccountBytes": {
+      "air": 762,
+      "fri": 17033,
+      "reduction": 4953,
+      "mmcs": 5239,
+      "ood": 2145,
+      "pcs": 1234,
+      "session": 422,
+      "upload": 81,
+      "buffer": 2389911
+    },
+    "permanentAccountBytes": {
+      "sequence": 16,
+      "spent": 233
+    },
+    "spentNullifierRentLamports": 1833880,
+    "permanentVerificationSequenceRentLamports": 731520
+  },
+  "payout": {
+    "amountLamports": "10000000",
+    "feeLamports": "0",
+    "recipientDelta": "10000000",
+    "workerCredit": "0",
+    "expiry": "100000000",
+    "registry": null
+  }
+}

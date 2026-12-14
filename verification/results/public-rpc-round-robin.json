@@ -1,0 +1,74 @@
+{
+  "method": "getSlot",
+  "commitment": "finalized",
+  "samples": [
+    {
+      "network": "devnet",
+      "provider": "api.devnet.solana.com",
+      "slot": 531678896,
+      "observedUTC": "2026-12-10T21:32:22.751Z"
+    },
+    {
+      "network": "devnet",
+      "provider": "solana-devnet.gateway.tatum.io",
+      "slot": 531678951,
+      "observedUTC": "2026-12-10T21:32:36.017Z"
+    },
+    {
+      "network": "mainnet",
+      "provider": "solana-rpc.publicnode.com",
+      "slot": 479951816,
+      "observedUTC": "2026-12-10T21:32:36.467Z"
+    },
+    {
+      "network": "mainnet",
+      "provider": "solana.api.pocket.network",
+      "slot": 479951880,
+      "observedUTC": "2026-12-10T21:32:50.459Z"
+    },
+    {
+      "network": "mainnet",
+      "provider": "solana-rpc.publicnode.com",
+      "slot": 479951943,
+      "observedUTC": "2026-12-10T21:33:04.077Z"
+    },
+    {
+      "network": "mainnet",
+      "provider": "solana-rpc.publicnode.com",
+      "slot": 479952002,
+      "observedUTC": "2026-12-10T21:33:16.963Z"
+    },
+    {
+      "network": "mainnet",
+      "provider": "solana.api.pocket.network",
+      "slot": 479952068,
+      "observedUTC": "2026-12-10T21:33:31.064Z"
+    },
+    {
+      "network": "mainnet",
+      "provider": "solana-rpc.publicnode.com",
+      "slot": 479952131,
+      "observedUTC": "2026-12-10T21:33:44.370Z"
+    }
+  ],
+  "limited": [
+    {
+      "provider": "solana-mainnet.gateway.tatum.io",
+      "status": 429,
+      "retryAfter": "60",
+      "observedUTC": "2026-12-10T21:33:03.803Z"
+    }
+  ],
+  "skipped": [
+    {
+      "network": "devnet",
+      "providers": []
+    },
+    {
+      "network": "mainnet",
+      "providers": [
+        "solana-mainnet.gateway.tatum.io"
+      ]
+    }
+  ]
+}

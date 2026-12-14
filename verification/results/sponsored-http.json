@@ -1,0 +1,35 @@
+{
+  "genesis": "BECm7gWaP2BvYKuFEJXbGfNu6iiQZKcLcxMRFkRudQbH",
+  "underfundedFee": {
+    "worker": "GhXcKzadg8EvYoKobqWCCePU7CFJBvQTwVD2VBrghWvX",
+    "feeLamports": "30000",
+    "feeBps": 30,
+    "uploadTransport": "v1",
+    "refundableRentLamports": "16849004640",
+    "networkFeeAllowanceLamports": "21270000",
+    "minimumSlots": 12881,
+    "eligible": false
+  },
+  "coveredFee": {
+    "worker": "GhXcKzadg8EvYoKobqWCCePU7CFJBvQTwVD2VBrghWvX",
+    "feeLamports": "75000000",
+    "feeBps": 30,
+    "uploadTransport": "v1",
+    "refundableRentLamports": "16849004640",
+    "networkFeeAllowanceLamports": "21270000",
+    "minimumSlots": 12881,
+    "eligible": true
+  },
+  "shortExpiry": {
+    "worker": "GhXcKzadg8EvYoKobqWCCePU7CFJBvQTwVD2VBrghWvX",
+    "feeLamports": "75000000",
+    "feeBps": 30,
+    "uploadTransport": "v1",
+    "refundableRentLamports": "16849004640",
+    "networkFeeAllowanceLamports": "21270000",
+    "minimumSlots": 12881,
+    "eligible": false
+  },
+  "ineligibleRequestStatus": 503,
+  "fundedJobCreated": false
+}

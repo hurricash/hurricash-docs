@@ -1,0 +1,18 @@
+{
+  "runtime": "LiteSVM",
+  "adapter": "RPC adapter executing the production signed transaction bytes",
+  "packetSha256": "e8fea06ae02433da508034f6e672fe9d28bd78159a2b5c61f536521681f231ba",
+  "transport": "v1",
+  "v1Writes": 638,
+  "unsupportedV1QuotedLegacy": true,
+  "verifierSha256": "e54ad60cd8eaad1c1890f46cf577b968e36d8dba297f62d8aba004f77b04c6a2",
+  "submittedTransactions": 2778,
+  "networkFeesLamports": "13905000",
+  "netLamportsRecovered": "12274113680",
+  "partialUploadRentReclaimedOnExpiredRootCallback": true,
+  "recoveredPendingSignature": "62tzLdEsTEgWDVBgQfZeacwo2HpCCmvbKjYsATEPHPfYoJN6gEfarS7q7xvCeH7diZZfhwLS4CEQtnUTNzh8CK87",
+  "verifiedSession": "8n1RhdgnnKhv2hUAEX3vf8dGLrrpWe2eCTHnWW5kqrdL",
+  "reclaimed": true,
+  "shortExpiryRejected": true,
+  "underfundedFeeRejected": true
+}

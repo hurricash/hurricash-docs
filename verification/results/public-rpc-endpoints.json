@@ -1,0 +1,371 @@
+{
+  "startedAtUTC": "2026-12-10T21:22:58+00:00",
+  "finishedAtUTC": "2026-12-10T21:26:43+00:00",
+  "methods": [
+    "getGenesisHash",
+    "getSlot(finalized)"
+  ],
+  "expectedGenesis": {
+    "mainnet": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+    "devnet": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG"
+  },
+  "maxSampledSlotSpread": 256,
+  "origin": "https://hurri.cash",
+  "endpoints": [
+    {
+      "provider": "Solana",
+      "cluster": "devnet",
+      "endpoint": "https://api.devnet.solana.com",
+      "source": "https://solana.com/developers/docs/references/clusters",
+      "sampledAtUTC": "2026-12-10T21:22:58+00:00",
+      "verified": true,
+      "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+      "finalizedSlot": 531676548,
+      "postAllowOrigin": "https://hurri.cash",
+      "capabilities": {
+        "getMultipleAccounts": {
+          "checked": true,
+          "ok": true,
+          "slot": 531676756,
+          "account": "11111111111111111111111111111111"
+        },
+        "getLatestBlockhash": {
+          "checked": true,
+          "ok": true,
+          "slot": 531676759
+        },
+        "getSignatureStatuses": {
+          "checked": true,
+          "ok": true,
+          "signature": "4bikowHeTXkWT8TyuW8cuqnaNUoysSZ4HdWX3ofDrxxcSS1UC1U31psN7hcP95G6Fgryjmmbt12E2RXEdqcmJRQn",
+          "found": true,
+          "slot": 531673898,
+          "finality": "finalized"
+        },
+        "getTransaction": {
+          "checked": true,
+          "ok": true,
+          "signature": "4bikowHeTXkWT8TyuW8cuqnaNUoysSZ4HdWX3ofDrxxcSS1UC1U31psN7hcP95G6Fgryjmmbt12E2RXEdqcmJRQn",
+          "found": true,
+          "slot": 531673898
+        }
+      },
+      "browserPreflight": {
+        "ok": true,
+        "allowOrigin": "https://hurri.cash",
+        "allowHeaders": [
+          "authorization",
+          "content-type"
+        ],
+        "httpStatus": 200
+      }
+    },
+    {
+      "provider": "Solana",
+      "cluster": "mainnet",
+      "endpoint": "https://api.mainnet.solana.com",
+      "source": "https://solana.com/developers/docs/references/clusters",
+      "sampledAtUTC": "2026-12-10T21:18:21+00:00",
+      "verified": false,
+      "failedMethod": "getGenesisHash",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "provider": "Solana",
+      "cluster": "mainnet",
+      "endpoint": "https://api.mainnet-beta.solana.com",
+      "source": "https://solana.com/rpc",
+      "sampledAtUTC": "2026-12-10T21:18:22+00:00",
+      "verified": false,
+      "failedMethod": "getGenesisHash",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "provider": "PublicNode",
+      "cluster": "mainnet",
+      "endpoint": "https://solana-rpc.publicnode.com",
+      "source": "https://solana.publicnode.com/",
+      "sampledAtUTC": "2026-12-10T21:23:01+00:00",
+      "verified": true,
+      "genesis": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+      "finalizedSlot": 479949146,
+      "postAllowOrigin": "*",
+      "capabilities": {
+        "getMultipleAccounts": {
+          "checked": true,
+          "ok": true,
+          "slot": 479949378,
+          "account": "11111111111111111111111111111111"
+        },
+        "getLatestBlockhash": {
+          "checked": true,
+          "ok": true,
+          "slot": 479949380
+        },
+        "getSignaturesForAddress": {
+          "checked": true,
+          "ok": true,
+          "slot": 479941860,
+          "signature": "3MrHVP1q3esFnM6UBCT3yQKqYtKY2Tj1CjWaoDMyXcSnKFunTJSAr8VpCYZa3NqLX55iVSkuk575dnrbTgFpgib7"
+        },
+        "getSignatureStatuses": {
+          "checked": true,
+          "ok": true,
+          "signature": "3MrHVP1q3esFnM6UBCT3yQKqYtKY2Tj1CjWaoDMyXcSnKFunTJSAr8VpCYZa3NqLX55iVSkuk575dnrbTgFpgib7",
+          "found": true,
+          "slot": 479941860,
+          "finality": "finalized"
+        },
+        "getTransaction": {
+          "checked": true,
+          "ok": true,
+          "signature": "3MrHVP1q3esFnM6UBCT3yQKqYtKY2Tj1CjWaoDMyXcSnKFunTJSAr8VpCYZa3NqLX55iVSkuk575dnrbTgFpgib7",
+          "found": true,
+          "slot": 479941860
+        }
+      },
+      "browserPreflight": {
+        "ok": true,
+        "allowOrigin": "*",
+        "allowHeaders": [
+          "content-type"
+        ],
+        "httpStatus": 204
+      }
+    },
+    {
+      "provider": "OnFinality",
+      "cluster": "mainnet",
+      "endpoint": "https://solana.api.onfinality.io/public",
+      "source": "https://www.onfinality.io/en/networks/solana",
+      "sampledAtUTC": "2026-12-10T21:18:25+00:00",
+      "verified": false,
+      "failedMethod": "getGenesisHash",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "Ankr",
+      "cluster": "devnet",
+      "endpoint": "https://rpc.ankr.com/solana_devnet",
+      "source": "https://www.ankr.com/blog/all-solana-rpc-urls-and-chain-ids/",
+      "sampledAtUTC": "2026-12-10T21:18:26+00:00",
+      "verified": false,
+      "failedMethod": "getGenesisHash",
+      "error": "RPC -32000: Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your personal API key for free."
+    },
+    {
+      "provider": "Ankr",
+      "cluster": "mainnet",
+      "endpoint": "https://rpc.ankr.com/solana",
+      "source": "https://www.ankr.com/blog/all-solana-rpc-urls-and-chain-ids/",
+      "sampledAtUTC": "2026-12-10T21:18:27+00:00",
+      "verified": false,
+      "failedMethod": "getGenesisHash",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "provider": "Pocket Network",
+      "cluster": "mainnet",
+      "endpoint": "https://solana.api.pocket.network",
+      "source": "https://docs.pocket.network/developers/supported-chains/",
+      "sampledAtUTC": "2026-12-10T21:23:05+00:00",
+      "verified": true,
+      "genesis": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+      "finalizedSlot": 479949171,
+      "postAllowOrigin": "https://hurri.cash",
+      "capabilities": {
+        "getMultipleAccounts": {
+          "checked": true,
+          "ok": true,
+          "slot": 479949402,
+          "account": "11111111111111111111111111111111"
+        },
+        "getLatestBlockhash": {
+          "checked": true,
+          "ok": true,
+          "slot": 479949412
+        },
+        "getSignaturesForAddress": {
+          "checked": true,
+          "ok": true,
+          "slot": 479941860,
+          "signature": "3MrHVP1q3esFnM6UBCT3yQKqYtKY2Tj1CjWaoDMyXcSnKFunTJSAr8VpCYZa3NqLX55iVSkuk575dnrbTgFpgib7"
+        },
+        "getSignatureStatuses": {
+          "checked": true,
+          "ok": true,
+          "signature": "3MrHVP1q3esFnM6UBCT3yQKqYtKY2Tj1CjWaoDMyXcSnKFunTJSAr8VpCYZa3NqLX55iVSkuk575dnrbTgFpgib7",
+          "found": true,
+          "slot": 479941860,
+          "finality": "finalized"
+        },
+        "getTransaction": {
+          "checked": true,
+          "ok": true,
+          "signature": "3MrHVP1q3esFnM6UBCT3yQKqYtKY2Tj1CjWaoDMyXcSnKFunTJSAr8VpCYZa3NqLX55iVSkuk575dnrbTgFpgib7",
+          "found": true,
+          "slot": 479941860
+        }
+      },
+      "browserPreflight": {
+        "ok": true,
+        "allowOrigin": "https://hurri.cash",
+        "allowHeaders": [
+          "content-type"
+        ],
+        "httpStatus": 204
+      }
+    },
+    {
+      "provider": "SubQuery",
+      "cluster": "mainnet",
+      "endpoint": "https://solana.rpc.subquery.network/public",
+      "source": "https://subquery.network/rpc/list",
+      "sampledAtUTC": "2026-12-10T21:20:51+00:00",
+      "verified": false,
+      "failedMethod": "getGenesisHash",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "provider": "Tatum",
+      "cluster": "mainnet",
+      "endpoint": "https://solana-mainnet.gateway.tatum.io",
+      "source": "https://freerpc.com/solana",
+      "sampledAtUTC": "2026-12-10T21:23:09+00:00",
+      "verified": true,
+      "genesis": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+      "finalizedSlot": 479949237,
+      "postAllowOrigin": "https://hurri.cash",
+      "capabilities": {
+        "getMultipleAccounts": {
+          "checked": true,
+          "ok": true,
+          "slot": 479949442,
+          "account": "11111111111111111111111111111111"
+        },
+        "getLatestBlockhash": {
+          "checked": true,
+          "ok": true,
+          "slot": 479949499
+        },
+        "getSignaturesForAddress": {
+          "checked": true,
+          "ok": false,
+          "error": "RPC -16401: Method 'getSignaturesForAddress' is not available for anonymous access. Please register at https://co.tatum.io/signup."
+        },
+        "getSignatureStatuses": {
+          "checked": true,
+          "ok": true,
+          "signature": "3MrHVP1q3esFnM6UBCT3yQKqYtKY2Tj1CjWaoDMyXcSnKFunTJSAr8VpCYZa3NqLX55iVSkuk575dnrbTgFpgib7",
+          "found": true,
+          "slot": 479941860,
+          "finality": "finalized"
+        },
+        "getTransaction": {
+          "checked": true,
+          "ok": true,
+          "signature": "3MrHVP1q3esFnM6UBCT3yQKqYtKY2Tj1CjWaoDMyXcSnKFunTJSAr8VpCYZa3NqLX55iVSkuk575dnrbTgFpgib7",
+          "found": true,
+          "slot": 479941860
+        }
+      },
+      "browserPreflight": {
+        "ok": true,
+        "allowOrigin": "https://hurri.cash",
+        "allowHeaders": [
+          "authorization",
+          "cache-control",
+          "content-type",
+          "dnt",
+          "solana-client",
+          "tron-client",
+          "x-api-key",
+          "x-ttm-sdk-debug",
+          "x-ttm-sdk-product",
+          "x-ttm-sdk-retry",
+          "x-ttm-sdk-version",
+          "x-ttm-session"
+        ],
+        "httpStatus": 204
+      }
+    },
+    {
+      "provider": "Tatum",
+      "cluster": "devnet",
+      "endpoint": "https://solana-devnet.gateway.tatum.io",
+      "source": "https://freerpc.com/solana",
+      "sampledAtUTC": "2026-12-10T21:23:22+00:00",
+      "verified": true,
+      "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+      "finalizedSlot": 531676745,
+      "postAllowOrigin": "https://hurri.cash",
+      "capabilities": {
+        "getMultipleAccounts": {
+          "checked": true,
+          "ok": true,
+          "slot": 531676976,
+          "account": "11111111111111111111111111111111"
+        },
+        "getLatestBlockhash": {
+          "checked": true,
+          "ok": true,
+          "slot": 531677027
+        },
+        "getSignatureStatuses": {
+          "checked": true,
+          "ok": true,
+          "signature": "4bikowHeTXkWT8TyuW8cuqnaNUoysSZ4HdWX3ofDrxxcSS1UC1U31psN7hcP95G6Fgryjmmbt12E2RXEdqcmJRQn",
+          "found": true,
+          "slot": 531673898,
+          "finality": "finalized"
+        },
+        "getTransaction": {
+          "checked": true,
+          "ok": true,
+          "signature": "4bikowHeTXkWT8TyuW8cuqnaNUoysSZ4HdWX3ofDrxxcSS1UC1U31psN7hcP95G6Fgryjmmbt12E2RXEdqcmJRQn",
+          "found": true,
+          "slot": 531673898
+        }
+      },
+      "browserPreflight": {
+        "ok": true,
+        "allowOrigin": "https://hurri.cash",
+        "allowHeaders": [
+          "authorization",
+          "cache-control",
+          "content-type",
+          "dnt",
+          "solana-client",
+          "tron-client",
+          "x-api-key",
+          "x-ttm-sdk-debug",
+          "x-ttm-sdk-product",
+          "x-ttm-sdk-retry",
+          "x-ttm-sdk-version",
+          "x-ttm-session"
+        ],
+        "httpStatus": 204
+      }
+    },
+    {
+      "provider": "OMNIA",
+      "cluster": "mainnet",
+      "endpoint": "https://endpoints.omniatech.io/v1/sol/mainnet/public",
+      "source": "https://docs.omniatech.io/public-rpc-endpoints",
+      "sampledAtUTC": "2026-12-10T21:21:45+00:00",
+      "verified": false,
+      "failedMethod": "getGenesisHash",
+      "error": "The read operation timed out"
+    },
+    {
+      "provider": "OMNIA",
+      "cluster": "devnet",
+      "endpoint": "https://endpoints.omniatech.io/v1/sol/devnet/public",
+      "source": "https://docs.omniatech.io/public-rpc-endpoints",
+      "sampledAtUTC": "2026-12-10T21:21:58+00:00",
+      "verified": false,
+      "failedMethod": "getGenesisHash",
+      "error": "The read operation timed out"
+    }
+  ]
+}

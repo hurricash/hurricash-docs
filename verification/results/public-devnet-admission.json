@@ -1,0 +1,11 @@
+{
+  "poolSlot": 531793448,
+  "verifierSlot": 531672904,
+  "payoutSignature": "ZHEAX4eeWwEd6WP1XaUfATnJiWHb9Errpifafe25bFHUXnDh4mnXKmHCWoxvsK8r4t6LA527siGTFtN4GYABUiy",
+  "payoutSlot": 531844981,
+  "nullifier": "2c6ffb22e556e1e5ce419255e131f0ad8b76a7ffe7f1773f401a1842449de3ebeafb3228863176f49f6660976f392f54",
+  "proofBytes": 2384302,
+  "worker": "CPepCTRkuEfExDGfih7N9hyqSNfVVD8LkW2jidJUn2h1",
+  "recipient": "2taNi3PrjVkfymRhBk6WgnqAQBqBknjyWTLgfobeVo4v",
+  "feeLamports": "30000"
+}
