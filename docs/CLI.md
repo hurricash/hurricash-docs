@@ -7,7 +7,7 @@ Use the standalone client to create a note, check a pool, or submit a withdrawal
 Download [hurricash-cli-0.10.0.tgz](https://hurri.cash/downloads/hurricash-cli-0.10.0.tgz) and [its checksum](https://hurri.cash/downloads/hurricash-cli-0.10.0.tgz.sha256). Check the digest against the [release recorded in the docs repository](https://github.com/hurricash/hurricash-docs/blob/main/docs/CLI.md) before installing.
 
 ```text
-c9027c45298cca4b62ffa861ea05219f3ca76ccc5dc472afebaa5cf197baa167
+f50d4a25a1f36ae3af5369984e00cbb1da1905ad79452c433222f38cff3466a1
 ```
 
 Run these commands from the download directory.
