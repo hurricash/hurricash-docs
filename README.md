@@ -10,6 +10,7 @@ These guides cover Classic v2 on Solana Mainnet. A withdrawal note gives its hol
 | Back up a note or move it between clients | [Withdrawal notes](docs/NOTES.md) |
 | Choose a fee payer and check a payout | [Withdraw SOL](docs/WITHDRAWALS.md) |
 | Review registration and run a worker | [Run a relayer](docs/RELAYERS.md) |
+| Ask an agent to prepare a worker | [Set up with an agent](docs/RELAYERS.md#set-up-with-an-agent) |
 | Use the standalone client | [Command line](docs/CLI.md) |
 | Inspect the program and proof | [Protocol](docs/PROTOCOL.md) |
 | Integrate with a worker | [SDK and API](docs/API.md) |

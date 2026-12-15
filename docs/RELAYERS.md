@@ -6,6 +6,20 @@ A relayer signs and submits a user's public proof and payout terms. The worker p
 
 Open [Relayers](https://hurri.cash/relayers) and read the live registry. During bootstrap, only the designated launch operator can register. The planned minimum per operator is **0.5% of the total HURRI supply at staking activation**. Public registration requires the program upgrade and mint activation. Listing on a launchpad cannot open registration.
 
+## Set up with an agent
+
+Send this message to an agent with terminal access. It checks the registry first. If registration is closed, it stops before changing your server or asking you to fund a wallet.
+
+```agent
+Use https://hurri.cash/downloads/hurricash-relayer-1.0.0-AGENT.md to check my eligibility and set up my Hurricash relayer. Install it only on a server I authorize. Leave funding and wallet approval to me. Verify a signed quote before reporting it online.
+```
+
+When eligible, give the agent your **public operator address**, a dedicated hostname and your fee from 0.25% to 0.35%. It needs authorized access to a fresh, always-on Debian or Ubuntu VPS with systemd. The agent builds the worker, configures HTTPS and Mainnet RPC, and prepares the registration form. You review the addresses, fund the worker and approve registration in your wallet. Keep the operator key off the server. Never paste keys or recovery words into chat.
+
+[AGENT.md](https://hurri.cash/downloads/hurricash-relayer-1.0.0-AGENT.md) · [SKILL.md](https://hurri.cash/downloads/hurricash-relayer-1.0.0-SKILL.md) · [Download the skill](https://hurri.cash/downloads/hurricash-relayer-1.0.0.zip) · [Source](https://github.com/hurricash/hurricash-relayer/tree/main/skills/hurricash-relayer)
+
+The [ZIP checksum](https://hurri.cash/downloads/hurricash-relayer-1.0.0.zip.sha256) is `9a246d61bc7e635ee06dc5bb6e4035cbf0d114838c2f63df30f6eea561bc7db1` (SHA-256).
+
 ## Calculate the minimum
 
 The registry reads the mint's total supply at activation and stores it in base units. Divide that number by 200 and round up to a whole base unit. The result stays fixed for every operator, including the launch operator, even if someone later burns tokens.
